@@ -1,5 +1,6 @@
 ---
 title: "Projects"
+hidden: true
 ---
 This is an informal list of some projects I've worked on. Most of these were done in my spare time.  
 
