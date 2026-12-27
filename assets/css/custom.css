@@ -1,0 +1,36 @@
+/* Site-specific overrides, appended to the theme's main.css (see customCSS in hugo.toml). */
+
+/* Header: name on the left, icons and theme switcher together on the right.
+   When they don't fit on one line, the icons wrap as a single right-aligned row. */
+.header-top {
+    gap: 0.5em 1em;
+    margin-top: 1.6em;
+}
+
+.header-top h1 {
+    margin-top: 0;
+}
+
+.header-top-right {
+    display: flex;
+    align-items: center;
+    gap: 0.75em;
+    margin-left: auto;
+}
+
+.header-top-right .social-icons {
+    display: flex;
+    gap: 0.75em;
+    margin: 0;
+}
+
+.header-top-right .social-icons li:not(:first-of-type) {
+    margin-left: 0;
+}
+
+.header-top-right .theme-switcher {
+    margin: 0;
+    padding: 0;
+    font-size: inherit;
+    cursor: pointer;
+}

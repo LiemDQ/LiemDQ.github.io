@@ -23,7 +23,7 @@ Every push to `main` builds and deploys to GitHub Pages. Drafts are excluded, so
 
 `themes/anubis` is a git submodule pointing to the author's own fork (`LiemDQ/hugo-theme-anubis`), which has diverged from upstream (ET Book fonts, sidenotes, link styling). There are two ways to change the site's look or templates:
 
-- **Override in this repo**: a file under `layouts/` shadows the theme file at the same path. The only one so far is `layouts/_default/_markup/render-image.html`.
+- **Override in this repo**: a file under `layouts/` shadows the theme file at the same path. Current overrides: `layouts/_default/_markup/render-image.html`, `layouts/partials/header.html` (icons on the right) and `layouts/_default/rss.xml` (posts only, plain-text summaries). CSS overrides go in `assets/css/custom.css`, which `customCSS` in `hugo.toml` appends to the theme stylesheet.
 - **Edit the fork**: commit and push inside `themes/anubis` first, then commit the updated submodule pointer here. CI checks out submodules, so an unpushed theme commit breaks the deploy.
 
 `.gitmodules` also lists `gokarna` and `congo`, but neither is actually checked in as a submodule; ignore them.
