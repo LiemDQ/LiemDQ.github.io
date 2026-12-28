@@ -1,14 +1,13 @@
 ---
-title: "The Law of Cost Structure Invariance"
+title: "The Principle of Cost Structure Invariance"
 draft: False
 date: 2025-08-01
 author: Liem Dam-Quang
 categories: ["engineering", "economics"]
 ---
 
-Abundance requires deflation. 
+At a fundamental level, raising the standard of living means making goods and services more affordable to everyone. Abundance requires deflation. To be precise: it needs technological deflation, which is prolonged and sustained, and arises from increased productivity or better products. The path to prosperity comes from understanding how goods become cheap.
 
-At a fundamental level, raising the standard of living means making goods and services more affordable to everyone. Lest the economists get upset, it's not just any form of deflation, to be precise: it's *technological* deflation, which is prolonged and sustained, and arises from increased productivity or better products. The path to prosperity comes from understanding *how goods become cheap*. 
 
 A common refrain is that cost reduction comes from economies of scale and [learning effects](https://corporatefinanceinstitute.com/resources/management/experience-curve/). For every doubling of cumulative capacity, the unit costs drop by a certain percentage. That percentage value is called the learning rate, and it varies by industry and by product. This phenomenon is sometimes called "[Wright's law](https://ourworldindata.org/learning-curve)" and has been observed in virtually every industry[^23]. 
 
