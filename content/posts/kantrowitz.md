@@ -166,6 +166,7 @@ The last solution is to use a geometry that will force the airflow to turn, prod
 <figcaption>
 Adding more oblique shocks improves pressure recovery, especially at high Mach numbers, but requires a more complicated inlet design. Source: <a href="https://arc.aiaa.org/doi/abs/10.2514/6.2005-7357">Ran and Mavris (2005)</a>
 </figcaption>
+</figure>
 
 The design of these intakes is a complex topic with *a lot* of literature behind it, and beyond the scope of this post. 
 
