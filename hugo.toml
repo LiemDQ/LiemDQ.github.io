@@ -47,6 +47,7 @@ tag = "tags"
 	enableSideNotes = true
 	readNextPosts = 4
 	readMore = false
+	toc = true
 	customCSS = ["css/custom.css"]
 
 	[params.author]

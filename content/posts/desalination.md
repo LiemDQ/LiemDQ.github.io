@@ -170,7 +170,7 @@ Today, about 1% of the world's drinking water is provided through desalination. 
 
 The tender for the Sorek 2 plant, which will be even larger and more cost-effective than Sorek 1, is [priced at $0.45/m3](https://www.gov.il/en/departments/news/desalination_260520). This is a very impressively low number. It’s low enough to affordable to all but the most impoverished households for their daily needs, year-round. This is the _miracle_ of desalination.
 
-# …And the wall
+## …And the wall
 
 Despite this astonishing progress, at the same time, there’s little evidence of an "exponential" adoption curve—if anything, growth is slowing down slightly, as the lowest-hanging fruits get picked. Why?
 <figure>

@@ -34,3 +34,63 @@
     font-size: inherit;
     cursor: pointer;
 }
+
+/* Table of contents (layouts/partials/toc.html): folded above the text on narrow screens. */
+.toc {
+    margin: 1em 0;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.75em;
+    line-height: 1.4;
+    color: var(--post-info-color);
+}
+
+.toc summary {
+    cursor: pointer;
+    color: var(--font-color);
+}
+
+.toc ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.toc ul ul {
+    padding-left: 1em;
+}
+
+.toc li {
+    margin: 0.5em 0;
+}
+
+#content .toc a {
+    color: inherit;
+    text-decoration: none;
+}
+
+#content .toc a:hover,
+#content .toc a:focus-visible,
+#content .toc a[aria-current] {
+    color: var(--link-state-color);
+}
+
+/* Wide screens: fixed in the left margin beside the 720px text column.
+   1240px is the narrowest window with room; toc.html uses the same number. */
+@media (min-width: 1240px) {
+    .toc {
+        position: fixed;
+        top: 8rem;
+        left: calc(50vw - 360px - 240px);
+        width: 200px;
+        max-height: calc(100vh - 10rem);
+        overflow-y: auto;
+        margin: 0;
+        font-size: 13px;
+    }
+}
+
+@media print {
+    .toc {
+        display: none;
+    }
+}

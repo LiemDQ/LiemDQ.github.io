@@ -1,0 +1,48 @@
+{{- /* Contents list for posts. Folded in the text column by default; assets/css/custom.css
+       moves it to the left margin on wide screens, where the script opens it and marks the
+       current section. `toc: false` in front matter turns it off for a post. */ -}}
+{{- $enabled := .Site.Params.toc | default false -}}
+{{- if isset .Params "toc" }}{{ $enabled = .Params.toc }}{{ end -}}
+{{- if and $enabled (eq .Type "posts") (in .TableOfContents "<li>") }}
+<details class="toc">
+    <summary>Contents</summary>
+    {{ .TableOfContents }}
+</details>
+<script>
+(() => {
+    const toc = document.querySelector("details.toc");
+    const wide = matchMedia("(min-width: 1240px)"); // keep in sync with custom.css
+    const setOpen = () => { toc.open = wide.matches; };
+    setOpen();
+    wide.addEventListener("change", setOpen);
+
+    document.addEventListener("DOMContentLoaded", () => {
+        const links = [...toc.querySelectorAll("a")];
+        const headings = links.map(a => document.getElementById(decodeURIComponent(a.hash.slice(1))));
+        let current = null;
+
+        const update = () => {
+            let active = null;
+            headings.forEach((h, i) => {
+                if (h && h.getBoundingClientRect().top < innerHeight / 3) active = links[i];
+            });
+            if (active === current) return;
+            current?.removeAttribute("aria-current");
+            active?.setAttribute("aria-current", "true");
+            current = active;
+
+            // Long lists scroll on their own; keep the current entry visible.
+            if (active && wide.matches) {
+                const box = toc.getBoundingClientRect(), item = active.getBoundingClientRect();
+                if (item.top < box.top || item.bottom > box.bottom) {
+                    toc.scrollTop += item.top - box.top - box.height / 2;
+                }
+            }
+        };
+        addEventListener("scroll", update, { passive: true });
+        addEventListener("resize", update);
+        update();
+    });
+})();
+</script>
+{{- end }}
